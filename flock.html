@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flock Management - Poultry Farm Management System</title>
+
+    <link rel="stylesheet" href="cc1.css">
+</head>
+<body>
+
+<header>
+    <h1>Poultry Farm Management System</h1>
+</header>
+
+<nav>
+    <a href="indext.html">📊Dashboard</a>
+    <a href="customer.html">👥Customers</a>
+    <a href="seles.html">🛒Sales</a>
+    <a href="flock.html">🐦Flock</a>
+    <a href="eggs.html">Egg Production</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="settings.html">Settings</a>
+</nav>
+
+<div class="container">
+
+    <h2>Flock Management</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Total Birds</h3>
+            <p>1195</p>
+        </div>
+
+        <div class="card">
+            <h3>Healthy Birds</h3>
+            <p>1180</p>
+        </div>
+
+        <div class="card">
+            <h3>unhealthy Birds</h3>
+            <p>15</p>
+        </div>
+
+        <div class="card">
+            <h3>Dead Birds</h3>
+            <p>5</p>
+        </div>
+
+    </div>
+
+    <h2>Add New Flock</h2>
+
+    <form>
+
+        <label>Batch Number</label><br>
+        <input type="text" placeholder="Enter Batch Number"><br><br>
+
+        <label>Bird Type</label><br>
+        <input type="text" placeholder="Broiler / Layer"><br><br>
+
+        <label>Total Birds</label><br>
+        <input type="number" placeholder="Enter Total Birds"><br><br>
+
+        <label>Arrival Date</label><br>
+        <input type="date"><br><br>
+
+        <button type="submit">Save Flock</button>
+
+    </form>
+
+    <br>
+
+    <h2>Flock Records</h2>
+
+    <table>
+
+        <tr>
+            <th>Batch No.</th>
+            <th>Bird Type</th>
+            <th>Total Birds</th>
+            <th>Arrival Date</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>B001</td>
+            <td>Broiler</td>
+            <td>500</td>
+            <td>01-06-2026</td>
+            <td>Healthy</td>
+        </tr>
+
+        <tr>
+            <td>B002</td>
+            <td>Layer</td>
+            <td>700</td>
+            <td>15-06-2026</td>
+            <td>Healthy</td>
+        </tr>
+
+        <tr>
+            <td>B003</td>
+            <td>Broiler</td>
+            <td>300</td>
+            <td>20-06-2026</td>
+            <td>Under Observation</td>
+        </tr>
+
+    </table>
+
+</div>
+
+<footer>
+    <p>© 2026 Poultry Farm Management System</p>
+</footer>
+
+</body>
+</html>

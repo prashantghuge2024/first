@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expenses - Poultry Farm Management System</title>
+
+    <link rel="stylesheet" href="cc1.css">
+</head>
+<body>
+
+<header>
+    <h1>Poultry Farm Management System</h1>
+</header>
+
+<nav>
+    <a href="indext.html">📊Dashboard</a>
+    <a href="customer.html">👥Customers</a>
+    <a href="seles.html">🛒Sales</a>
+    <a href="flock.html">🐦Flock</a>
+    <a href="eggs.html">Egg Production</a>
+    <a href="expenses.html">Expenses</a>
+    <a href="settings.html">Settings</a>
+</nav>
+
+<div class="container">
+
+    <h2>Expense Management</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Total Expenses</h3>
+            <p>₹45,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Feed Cost</h3>
+            <p>₹20,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Medicine Cost</h3>
+            <p>₹8,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Other Expenses</h3>
+            <p>₹17,000</p>
+        </div>
+
+    </div>
+
+    <h2>Add Expense</h2>
+
+    <form>
+
+        <label>Expense Date</label><br>
+        <input type="date"><br><br>
+
+        <label>Expense Type</label><br>
+        <input type="text" placeholder="Feed / Medicine / Electricity"><br><br>
+
+        <label>Amount (₹)</label><br>
+        <input type="number" placeholder="Enter Amount"><br><br>
+
+        <label>Description</label><br>
+        <input type="text" placeholder="Enter Description"><br><br>
+
+        <button type="submit">Save Expense</button>
+
+    </form>
+
+    <br>
+
+    <h2>Expense Records</h2>
+
+    <table>
+
+        <tr>
+            <th>ID</th>
+            <th>Date</th>
+            <th>Expense Type</th>
+            <th>Description</th>
+            <th>Amount</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>30-06-2026</td>
+            <td>Feed</td>
+            <td>Chicken Feed Purchase</td>
+            <td>₹12,000</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>28-06-2026</td>
+            <td>Medicine</td>
+            <td>Vaccination</td>
+            <td>₹4,500</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>26-06-2026</td>
+            <td>Electricity</td>
+            <td>Monthly Bill</td>
+            <td>₹3,800</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>25-06-2026</td>
+            <td>Transport</td>
+            <td>Egg Delivery</td>
+            <td>₹2,000</td>
+        </tr>
+
+    </table>
+
+</div>
+
+<footer>
+    <p>© 2026 Poultry Farm Management System</p>
+</footer>
+
+</body>
+</html>
